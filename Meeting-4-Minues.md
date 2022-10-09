@@ -1,18 +1,32 @@
-Date/Location: 13-01-2022, ZOOM <br>
-Attendees: Syed Hasib Abdullah (HA) , Abdul Mukit(AM), Abu Jafar (AJ), Gazi Muhim (GM), Monowar Hossain (MH) <br>
-Start Time: 9.00 PM <br>
-End Time: 10.05 PM <br>
+**Date/Location:** 9-Oct-2022, ZOOM    <br>
+**Attendees:** Jafrin Akter Alo(JAA), Muhammad Mahbub Sarwar Shafi (MMSS), Fariha Zaman Nishat (FZN), Zannatul Tazree Ramisa (ZTR)   <br>
+**Start Time:** 8:30 PM     <br>
+**End Time:** 10:00 PM       <br>
 
-# Progress:
+**Decisions**
 
-Meeting was fruitful. Almost maximum problem related with Installation , use and Other problems was successfully solved. Everyone's participations as well as cooperation was wonderfull.
+**=========**
+* Finding final objectives.
+* Discuss Git wiki.
+* Discuss Git Commands & Github.
+* Decide Sprint Backlog.
 
+**Actions**
 
+**=======**
 
-# Decisions taken:
+* Discussed about 4 features for sprint 1
+* Discussed and divided the remaining work in the project-
+1. Member Request
+2. User home
+3. Billing(user)
+4. Billing(admin)
+5. program food management
+6. sign up 
+* Give Task 1 (Discussed about git and github).
 
-1. We will try to complete our individulas work in due time. <br>
-2. Will cooperate with Team members continuously. <br>
-3. We will solve Our problems together with our Teammates. <br>
+[**Task 1: Git & Github**] (https://cloud.degoo.com/share/JFc7ZMKlgJlTZBXuD094_A) <br>
+<br>
+**Prepared by: Fariha Zaman Nishat**
 
 

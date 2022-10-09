@@ -1,25 +1,37 @@
-# Date/Location: 13-Jan-2022 at 9:00 PM in ZOOM <br> <br>
+**Date/Location:** 9-October-2022 at 08:30 PM in ZOOM
+
+**Information Updates/Reminders**
+
+**=============================**
+*	Next 25-Sep-2022 -- 17-Oct-2022  is for Sprint-2
+
+*	Everyone should be able to use 
+        
+        Virtual Studio Code 
+        Github
+        github wiki’s
+        Trello
+        Slack
+*	Everyone should be able to code in 
+
+        HTML
+        CSS
+        PHP
+        Bootstrap
+        Laravel   
+
+**Decisions Needed**
+
+**================**
+* Decisions taken on which functions a sprint will be considered from product backlog.
 
 
 
-# Information Updates/Reminders
+**General Items**
 
-=============================
-## As our previous meeting was not successfull for some internet interruption , So today we will make the lackings ..
+**=============**
 
-* Sprint 2 12-01-2022 to 15-01-2022
+* Every member needs to be added to the GitHub repository as **collaborators**. 
+* Features for Sprint-2 need to be discussed.
 
-* Sprint 2 evolution 16-Jan-2022
-
-* Install Git bash (https://git-scm.com/downloads)
-
-* Install DoxyGen (https://www.doxygen.nl/files/doxygen-1.9.3-setup.exe)
-* Git bash tutorial (https://github.com/abdulmukit98/abdulmukit98.github.io)
-* Create Account Toggle_track
-
-* Using Firebase as well as solving Firebase Related Software Problems.
-* Demo Use of Doxygen.
-* Demo use of Toggle.
-* How to use MVC in our Project
-
-
+**Prepared By: Fariha Zaman Nishat**

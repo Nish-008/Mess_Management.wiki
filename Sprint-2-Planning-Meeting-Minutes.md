@@ -1,39 +1,31 @@
-**Date/Location:** 11-Jan-2022, ZOOM & 12-Jan-2022    <br>
-**Attendees:** Abdul Mukit(AM), Abu Jafar (AJ), Gazi Muhim (GM), Hasib Abdullah (HA), Monowar Hossain (MH)   <br>
-**Start Time:** 9:30 PM     <br>
-**End Time:** 10:00 PM       <br>
+**Date/Location:** 02-October-2022, GOOGLE MEET    <br>
+**Attendees:** Jafrin Akter Alo(JAA), Muhammad Mahbub Sarwar Shafi (MMSS), Fariha Zaman Nishat (FZN), Zannatul Tazree Ramisa (ZTR)   <br>
+**Start Time:** 06:30 PM     <br>
+**End Time:** 08:00 PM       <br>
 
 **Decisions**
 
 **=========**
-* Finding Initial objectives.
-* Discuss GitBash
-* Discuss Sprin-2 backlog 
+* Finding final Objectives.
+* Sprint-2 backlog selection and work assign.
 
 **Actions**
 
 **=======**
+* 1 Create a Trello list of sprint-2 backlog.
+* 2 Document and update project details in GitHub wiki pages.
+* 3 Learn laravel. 
+* 4 Practice doing coding with laravel framework and finish the project.
+* 5 Finding proper documentation tools.
+* 6 Coding Standards identification.
 
-* 1 Create toggle_track account
-* 2 Discussed about 5 features for sprint 2
-* 3 Assign Features
-* 4 Install Git-Bash
-* 5 Install Doxygen
-
-**Features**
-* Product-Details
-* Shopping-Cart
-* Wish-List
-* Order PCB
-* Item availablity remainder
-* Search Product / Category
-
-
-| Features   | Allocated team member(s) |	Deadline | 
+| Action   | Allocated team member(s) |	Deadline      | 
 |----------|--------------------------|---------------|
-| Product Details |	MH        |  16/01/2022   |
-| Shopping cart |	SH	      |  16/01/2022   |
-| Wish list |		GM      |  16/01/2022   |   
-| Order PCB |	   AM	      |  16/01/2022   |   
-| Search Product |       AJ	      |  16/01/2022   |
+| Action-1 |	       FZN	          |  20/09/2022   |
+| Action-2 |	       FZN            |  20/09/2022   |
+| Action-3 |	JAA, MMSS, FZM, ZTR	  |  20/09/2022   |   
+| Action-4 |	JAA, MMSS, FZM, ZTR   |  20/09/2022   |   
+| Action-5 |          MMSS	          |  18/09/2022   |   
+| Action-6 |        ZTR, FZN          |  23/03/2022   |
 
+**Prepared By: Fariha Zaman Nishat**
