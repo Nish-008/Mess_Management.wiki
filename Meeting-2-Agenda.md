@@ -1,0 +1,30 @@
+**Date/Location:** 19-September-2022 at 09:30 PM in GOOGLE MEET
+
+**Information Updates/Reminders**
+
+**=============================**
+*	Next 20-Sep-2022 -- 25-Sep-2022  is for Sprint-1
+
+*	Everyone should be able to use 
+        
+        Virtual Studio Code 
+        Github
+        github wiki’s
+        Trello
+        Slack
+
+**Decisions Needed**
+
+**================**
+* Decisions taken on which functions a sprint will be considered from product backlog.
+
+
+
+**General Items**
+
+**=============**
+
+* Every member needs to be added to the GitHub repository as **collaborators**. 
+* Features for Sprint-1 need to be discussed.
+
+**Prepared By: Muhammad Mahbub Sarwar Shafi**

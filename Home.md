@@ -27,4 +27,3 @@ MySQL will be used to store the data of the officers and admins.
 * Fariha Zaman Nishat (2054901008)
 * Muhammad Mahbub Sarwar Shafi (2054901049)
 * Zannatul Tazree Ramisa (2054901004)
-
