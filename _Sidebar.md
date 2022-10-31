@@ -13,3 +13,6 @@
 
    * [Meeting 4 Agenda](https://github.com/Nish-008/Mess_Management/wiki/Meeting-4-Agenda)
    * [Meeting 4 Minutes](https://github.com/Nish-008/Mess_Management/wiki/Meeting-4-Minues)
+
+   * [Meeting 5 Agenda](https://github.com/Nish-008/Mess_Management/wiki/Meeting-5--Agenda)
+   * [Meeting 5 Minutes](https://github.com/Nish-008/Mess_Management/wiki/Meeting-5-Minute)
